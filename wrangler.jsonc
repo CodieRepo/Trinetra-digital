@@ -9,6 +9,16 @@
   ],
   "workers_dev": true,
   "preview_urls": true,
+  "routes": [
+    {
+      "pattern": "trinetradigitalsolution.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.trinetradigitalsolution.com",
+      "custom_domain": true
+    }
+  ],
   "upload_source_maps": true,
   "placement": {
     "mode": "smart"
