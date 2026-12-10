@@ -221,6 +221,28 @@ const QR_TOOL_SCHEMA = [
       description: "6 Months Free Trial for the first 5 customers",
     },
   },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "Is the 1-Minute QR Menu Card Maker really free?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes, creating and downloading your printable QR Menu Card is 100% free with no login or credit card required.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Who gets the 6-Month Free Trial of Trinetra Restaurant OS?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "The first 5 restaurants, cafes, or food outlets that claim early partner access receive 6 months of Trinetra Restaurant OS (live QR ordering, Kitchen Display, POS, and billing) completely free.",
+        },
+      },
+    ],
+  },
 ];
 
 export default function FreeQrMenuPage() {
@@ -520,7 +542,7 @@ export default function FreeQrMenuPage() {
   )}`;
 
   return (
-    <div className="min-h-screen bg-transparent text-ink-1 pt-24 pb-20 px-4 sm:px-6">
+    <div className="min-h-screen bg-transparent text-ink-1 pt-24 pb-20 px-4 sm:px-6 overflow-x-hidden">
       <SEO
         title="Free 1-Minute QR Menu Maker | Trinetra Restaurant OS"
         description="Create a printable QR Menu Card for your cafe, restaurant, or food stall in 60 seconds — 100% Free, no login required. Upgrade to Trinetra Restaurant OS for 6 months free (first 5 restaurants)."
@@ -659,14 +681,14 @@ export default function FreeQrMenuPage() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-12 gap-2">
+              <div className="grid grid-cols-2 sm:grid-cols-12 gap-2">
                 <input
                   type="text"
                   value={newItemName}
                   onChange={(e) => setNewItemName(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleAddItem()}
                   placeholder="Item name (e.g. Cold Coffee)"
-                  className="sm:col-span-5 h-10 px-3 rounded-lg bg-surface-1 border border-border text-sm text-ink-1 focus:outline-none focus:border-accent"
+                  className="col-span-2 sm:col-span-5 h-11 sm:h-10 px-3 rounded-lg bg-surface-1 border border-border text-sm text-ink-1 focus:outline-none focus:border-accent"
                 />
                 <input
                   type="text"
@@ -674,7 +696,7 @@ export default function FreeQrMenuPage() {
                   onChange={(e) => setNewItemPrice(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleAddItem()}
                   placeholder="Price (₹)"
-                  className="sm:col-span-3 h-10 px-3 rounded-lg bg-surface-1 border border-border text-sm text-ink-1 focus:outline-none focus:border-accent"
+                  className="col-span-1 sm:col-span-3 h-11 sm:h-10 px-3 rounded-lg bg-surface-1 border border-border text-sm text-ink-1 focus:outline-none focus:border-accent"
                 />
                 <input
                   type="text"
@@ -682,12 +704,12 @@ export default function FreeQrMenuPage() {
                   onChange={(e) => setNewItemCategory(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleAddItem()}
                   placeholder="Category"
-                  className="sm:col-span-2 h-10 px-3 rounded-lg bg-surface-1 border border-border text-sm text-ink-1 focus:outline-none focus:border-accent"
+                  className="col-span-1 sm:col-span-2 h-11 sm:h-10 px-3 rounded-lg bg-surface-1 border border-border text-sm text-ink-1 focus:outline-none focus:border-accent"
                 />
                 <button
                   type="button"
                   onClick={handleAddItem}
-                  className="sm:col-span-2 h-10 rounded-lg bg-accent text-[#111010] font-semibold text-xs flex items-center justify-center gap-1 hover:opacity-90 transition-opacity"
+                  className="col-span-2 sm:col-span-2 h-11 sm:h-10 rounded-lg bg-accent text-[#111010] font-semibold text-xs flex items-center justify-center gap-1 hover:opacity-90 transition-opacity"
                 >
                   <Plus className="w-4 h-4" />
                   Add

@@ -245,8 +245,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Trinetra Digital Solution — Custom Website Development, CRM & Digital Solutions"
-        description="Trinetra Digital Solution is a trusted technology and growth agency. We engineer custom websites, business CRM systems, and performance marketing campaigns for growing companies."
+        title="Trinetra Digital Solution — Restaurant OS, Custom Websites, CRM & Digital Solutions"
+        description="Trinetra Digital Solution builds Trinetra Restaurant OS (6-Month Free Trial for first 5 restaurants), free 1-minute QR Menu Maker, custom websites, business CRM systems, and growth automation."
         canonical="https://trinetradigitalsolution.com/"
       />
 
@@ -425,16 +425,16 @@ export default function Home() {
                   Apne cafe ya restaurant ka printable QR Menu 60 seconds me free banayein — ya live ordering, Kitchen Display (KDS) aur POS billing ke liye Trinetra Restaurant OS ka 6-Month Free Trial claim karein.
                 </p>
               </div>
-              <div className="flex flex-wrap gap-3 shrink-0 w-full lg:w-auto">
+              <div className="flex flex-col sm:flex-row flex-wrap gap-3 shrink-0 w-full lg:w-auto">
                 <Link
                   to="/free-qr-menu"
-                  className="inline-flex items-center justify-center h-11 px-5 rounded-lg bg-cta text-ink-inverse hover:bg-cta-hover font-semibold text-xs uppercase tracking-wider transition-all"
+                  className="inline-flex items-center justify-center w-full sm:w-auto h-11 px-5 rounded-lg bg-cta text-ink-inverse hover:bg-cta-hover font-semibold text-xs uppercase tracking-wider transition-all"
                 >
                   Create Free QR Menu &rarr;
                 </Link>
                 <Link
                   to="/free-qr-menu#trial-claim"
-                  className="inline-flex items-center justify-center h-11 px-5 rounded-lg border border-accent/40 bg-accent/10 hover:bg-accent/20 text-accent font-semibold text-xs uppercase tracking-wider transition-all"
+                  className="inline-flex items-center justify-center w-full sm:w-auto h-11 px-5 rounded-lg border border-accent/40 bg-accent/10 hover:bg-accent/20 text-accent font-semibold text-xs uppercase tracking-wider transition-all"
                 >
                   Claim 6-Month Free Trial
                 </Link>
