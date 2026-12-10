@@ -29,6 +29,7 @@ const RestaurantPortal = lazy(() => import("@/views/restaurant/RestaurantPortal"
 // Vertical Module Public & Staff Pages
 const PublicRestaurantMenuPage = lazy(() => import("@/views/public/PublicRestaurantMenuPage"));
 const OrderStatusPage          = lazy(() => import("@/views/public/OrderStatusPage"));
+const FreeQrMenuPage           = lazy(() => import("@/views/public/FreeQrMenuPage"));
 const StaffOpsPage             = lazy(() => import("@/views/staff/StaffOpsPage"));
 
 
@@ -120,6 +121,9 @@ function AnimatedRoutes() {
           {/* Restaurant Portal */}
           <Route path="/restaurant"              element={<RestaurantPortal />} />
           <Route path="/restaurant/*"            element={<RestaurantPortal />} />
+
+          {/* Free Public Tools */}
+          <Route path="/free-qr-menu"                        element={<FreeQrMenuPage />} />
 
           {/* Vertical Module Routes — Restaurant OS */}
           <Route path="/r/:tableToken"                        element={<PublicRestaurantMenuPage />} />

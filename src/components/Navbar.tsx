@@ -11,6 +11,7 @@ const WA_URL = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hi, I'm in
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
+  { label: "Free QR Menu", href: "/free-qr-menu" },
   { label: "Services", href: "/services" },
   { label: "Pricing", href: "/pricing" },
   { label: "About", href: "/about" },

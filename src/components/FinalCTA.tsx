@@ -169,6 +169,8 @@ export function FinalCTAFooter() {
                 <Link to="/services/digital-marketing" className="text-ink-2 hover:text-accent transition-colors font-medium">Social Media Management</Link>
                 <Link to="/services/crm-development" className="text-ink-2 hover:text-accent transition-colors font-medium">Automation &amp; CRM</Link>
                 <Link to="/services/crm-development" className="text-ink-2 hover:text-accent transition-colors font-medium">Custom Software</Link>
+                <Link to="/free-qr-menu" className="text-accent hover:underline transition-colors font-semibold">Free QR Menu Maker</Link>
+                <Link to="/free-qr-menu#trial-claim" className="text-ink-2 hover:text-accent transition-colors font-medium">Restaurant OS (6-Mo Free)</Link>
               </div>
             </div>
             <div>

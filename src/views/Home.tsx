@@ -350,6 +350,12 @@ export default function Home() {
                 ref={shortcutsRef}
                 className="flex flex-wrap gap-2 mt-2"
               >
+                <Link
+                  to="/free-qr-menu"
+                  className="inline-flex items-center h-8 px-3 rounded-md border border-accent/40 bg-accent/10 hover:bg-accent/20 text-[10px] font-semibold text-accent transition-colors font-mono tracking-wide"
+                >
+                  Free 1-Min QR Menu →
+                </Link>
                 {[
                   { label: "I Need A Website", anchor: "services-website" },
                   { label: "I Need More Leads", anchor: "services-marketing" },
@@ -398,6 +404,41 @@ export default function Home() {
               className="lg:col-span-5 relative w-full max-w-[360px] sm:max-w-[460px] lg:max-w-none mx-auto flex items-center justify-center pt-2 lg:pt-0"
             >
               <HeroScrollAnimation />
+            </div>
+          </div>
+        </section>
+
+        {/* ── 1.5 RESTAURANT OS & FREE QR MENU SPOTLIGHT ── */}
+        <section className="py-12 relative z-10 bg-transparent border-b border-border">
+          <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+            <div className="rounded-2xl bg-[#181312] border border-[#c26d5c]/40 p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-2xl">
+              <div className="space-y-2.5 max-w-2xl text-left">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#c26d5c]/15 border border-[#c26d5c]/35 text-[#c26d5c] text-[11px] font-mono font-bold uppercase tracking-wider">
+                  <Zap className="w-3.5 h-3.5" />
+                  Trinetra Restaurant OS • First 5 Customers Only
+                </div>
+                <h2 className="text-xl sm:text-3xl font-bold font-display text-ink-1">
+                  6 Months Free Trial +{" "}
+                  <span className="text-accent">1-Minute Free QR Menu</span>
+                </h2>
+                <p className="text-xs sm:text-sm text-ink-2 leading-relaxed">
+                  Apne cafe ya restaurant ka printable QR Menu 60 seconds me free banayein — ya live ordering, Kitchen Display (KDS) aur POS billing ke liye Trinetra Restaurant OS ka 6-Month Free Trial claim karein.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 shrink-0 w-full lg:w-auto">
+                <Link
+                  to="/free-qr-menu"
+                  className="inline-flex items-center justify-center h-11 px-5 rounded-lg bg-cta text-ink-inverse hover:bg-cta-hover font-semibold text-xs uppercase tracking-wider transition-all"
+                >
+                  Create Free QR Menu &rarr;
+                </Link>
+                <Link
+                  to="/free-qr-menu#trial-claim"
+                  className="inline-flex items-center justify-center h-11 px-5 rounded-lg border border-accent/40 bg-accent/10 hover:bg-accent/20 text-accent font-semibold text-xs uppercase tracking-wider transition-all"
+                >
+                  Claim 6-Month Free Trial
+                </Link>
+              </div>
             </div>
           </div>
         </section>
